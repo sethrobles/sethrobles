@@ -5,7 +5,7 @@ MIT '27 — Mechanical Engineering (Instrumentation & Robotics)
 I'm a mechanical engineer and roboticist with a focus on autonomous systems and embedded control. My experience spans from hands-on prototyping and PCB design to robotics research and (recently) field testing — combining mechanical design, electronics, and software to build reliable systems.
 
 🌍  Based in Cambridge, MA  
-🖥️  Portfolio: [sethrobles.github.io](https://sethrobles.github.io)  
+🖥️  Portfolio: [sirobles.com](https://sirobles.com)  
 ✉️  Contact: sirobles@mit.edu  
 
 ---
